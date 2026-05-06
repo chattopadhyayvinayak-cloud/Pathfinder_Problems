@@ -1,0 +1,31 @@
+# LaTeX compilation artifacts
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.dpth
+*.md5
+*.auxlock
+*.toc
+*.lof
+*.lot
+
+# PDF files (optional - include if you want to track PDFs, exclude for smaller repo)
+# *.pdf
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
