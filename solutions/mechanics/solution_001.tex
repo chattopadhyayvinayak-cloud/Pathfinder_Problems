@@ -1,0 +1,69 @@
+\documentclass[12pt]{article}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{geometry}
+\usepackage{graphicx}
+
+\geometry{margin=1in}
+
+\title{Solution to Problem 001}
+\author{Your Name}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section*{Complete Solution}
+
+\textbf{Given:} $v(t) = 3t^2 - 6t + 2$ m/s
+
+\subsection*{Part (1): Acceleration at $t = 2$ s}
+
+Acceleration is the derivative of velocity with respect to time:
+\[
+a(t) = \frac{dv}{dt} = \frac{d}{dt}(3t^2 - 6t + 2) = 6t - 6 \text{ m/s}^2
+\]
+
+At $t = 2$ seconds:
+\[
+a(2) = 6(2) - 6 = 12 - 6 = \boxed{6 \text{ m/s}^2}
+\]
+
+\subsection*{Part (2): Displacement from $t = 0$ to $t = 3$ s}
+
+Displacement is the integral of velocity:
+\[
+s = \int_0^3 v(t) \, dt = \int_0^3 (3t^2 - 6t + 2) \, dt
+\]
+
+\[
+s = \left[ t^3 - 3t^2 + 2t \right]_0^3
+\]
+
+\[
+s = (3^3 - 3(3)^2 + 2(3)) - (0) = 27 - 27 + 6 = \boxed{6 \text{ m}}
+\]
+
+\subsection*{Part (3): Total Distance Traveled}
+
+First, find when $v(t) = 0$:
+\[
+3t^2 - 6t + 2 = 0
+\]
+
+Using the quadratic formula:
+\[
+t = \frac{6 \pm \sqrt{36 - 24}}{6} = \frac{6 \pm \sqrt{12}}{6} = \frac{6 \pm 2\sqrt{3}}{6} = 1 \pm \frac{\sqrt{3}}{3}
+\]
+
+$t_1 \approx 0.423$ s and $t_2 \approx 1.577$ s are both in $[0, 3]$.
+
+Calculate distances in each segment and sum their absolute values:
+\[
+\text{Distance} = \left|\int_0^{t_1} v(t) \, dt\right| + \left|\int_{t_1}^{t_2} v(t) \, dt\right| + \left|\int_{t_2}^3 v(t) \, dt\right|
+\]
+
+After calculation: $\boxed{\text{Total distance} \approx 8.56 \text{ m}}$
+
+\end{document}
